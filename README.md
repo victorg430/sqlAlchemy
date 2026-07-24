@@ -9,7 +9,7 @@ to workouts with reps/sets/duration data.
 Workout and Exercise).
 
 ## Installation
-\`\`\`bash
+```bash
 pipenv install
 pipenv shell
 cd server
@@ -17,14 +17,13 @@ flask db init
 flask db migrate -m "initial migration"
 flask db upgrade head
 python seed.py
-\`\`\`
+```
 
 ## Running the App
-\`\`\`bash
+```bash
 cd server
 flask run -p 5555
-# or: python app.py
-\`\`\`
+```
 
 ## Endpoints
 
@@ -43,4 +42,4 @@ flask run -p 5555
 ## Validations
 - **Table constraints:** exercise name not blank, workout `duration_minutes > 0`, `reps`/`sets` non-negative.
 - **Model validations:** exercise name required, category must be one of `strength/cardio/flexibility/balance`, workout duration must be positive, reps/sets can't be negative.
-- **Schema validations:** required fields on create, `category` restricted via `OneOf`, numeric fields restricted via `Range`.# sqlAlchemy
+- **Schema validations:** required fields on create, `category` restricted via `OneOf`, numeric fields restricted via `Range`.
